@@ -1,0 +1,35 @@
+.parent-container {
+  
+  justify-content: center;
+  
+  align-items: center;
+
+  
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    font-size: 115px;
+    color: #ff0000;
+
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    color: white;
+}
+
+body {
+  background-image: url("hackersbackground.jpg");
+  background-size: cover; 
+  background-position: center;
+  margin: 0;
+  
+}
+
+.hackersbackground {
+    object-fit: cover;
+}
